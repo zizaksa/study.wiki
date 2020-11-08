@@ -2,7 +2,7 @@
   - [[팀 가입]]
   - [[설치 프로그램 및 셋업]]
 
-- C/C++ 스터디
+- [C/C++ 스터디](https://github.com/zizaksa/prac-cpp)
 
 - Git 스터디
   - [[Git 기초 사용법]]
